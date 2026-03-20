@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Underground</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== MENU ===== -->
+<section id="menu">
+  <h1>🐍 Snake Underground</h1>
+
+  <canvas id="snakePreview"></canvas>
+
+  <div class="menu-box">
+    <h3>Pilih Level</h3>
+    <button onclick="startGame(5)">Easy</button>
+    <button onclick="startGame(8)">Medium</button>
+    <button onclick="startGame(12)">Hard</button>
+
+    <h3>🏆 Skor Tertinggi</h3>
+    <ul id="leaderboard"></ul>
+  </div>
+</section>
+
+<!-- ===== GAME ===== -->
+<section id="game">
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="joystick">
+    <div id="stick"></div>
+  </div>
+
+  <div id="notif"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
